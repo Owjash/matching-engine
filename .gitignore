@@ -1,0 +1,17 @@
+# Build directories
+build/
+build-*/
+
+# Compiled files
+*.o
+*.a
+*.dylib
+*.so
+
+# macOS system files
+.DS_Store
+
+# VS Code local settings
+.vscode/
+# macOS debugging artifacts
+*.dSYM/
